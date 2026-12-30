@@ -1,0 +1,8 @@
+{
+  "name": "7wangduan-card-server",
+  "version": "1.6.13",
+  "private": true,
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

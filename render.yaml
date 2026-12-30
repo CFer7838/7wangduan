@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: 7wangduan-card-server
+    runtime: node
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: ADMIN_PASSWORD
+        value: 7Wadmin2026
+      - key: NODE_VERSION
+        value: 18.17.0
